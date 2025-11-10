@@ -20,7 +20,17 @@ body {
 
 h1 {
   text-align: center;
-  color: #fff;
+  color: #f90;
+}
+
+.shape-maker {
+  display: flex;
+  place-items: center;
+  padding-top: 50px;
+}
+
+button {
+  background-color: #f90;
 }
 
 .grid-container {
