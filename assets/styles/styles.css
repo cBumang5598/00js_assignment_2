@@ -67,20 +67,17 @@ select {
 
 .box-1 {
   background: rgb(44, 44, 44);
-  border-radius: 5px;
+  border-top-left-radius: 5px;
 }
-
 .box-5 {
   background: rgb(44, 44, 44);
-  border-radius: 5px;
+  border-top-right-radius: 5px;
 }
-
 .box-16 {
   background: rgb(44, 44, 44);
-  border-radius: 5px;
+  border-bottom-left-radius: 5px;
 }
-
 .box-20 {
   background: rgb(44, 44, 44);
-  border-radius: 5px;
+  border-bottom-right-radius: 5px;
 }
