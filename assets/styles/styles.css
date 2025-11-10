@@ -40,9 +40,10 @@ button {
 }
 
 select {
-  padding-right: 100px;
+  padding-right: 150px;
   padding-top: 5px;
   padding-bottom: 5px;
+  padding-left: 10px;
   background-color: rgb(44 44 44);
   color: #fff;
   border-radius: 3px;
