@@ -1,6 +1,14 @@
 @charset "utf-8";
 @import "./reset.css";
 
+:root {
+  --color-blue: #09f;
+  --color-green: #9f0;
+  --color-orange: #f90;
+  --color-pink: #f09;
+  --color-purple: #90f;
+}
+
 body {
   background-color: rgb(23, 23, 23);
 }
