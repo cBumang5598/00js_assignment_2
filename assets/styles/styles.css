@@ -9,6 +9,19 @@
   --color-purple: #90f;
 }
 
+.shape {
+    width: 80px; 
+    height: 80px;
+}
+
+.square {
+    border-radius: 10px;
+}
+
+.circle {
+    border-radius: 50%;
+}
+
 body {
   background-color: rgb(23, 23, 23);
 }
@@ -37,6 +50,7 @@ button {
   color: #fff;
   padding: 5px 15px 5px 15px;
   border-radius: 3px;
+  cursor: pointer;
 }
 
 select {
@@ -47,6 +61,7 @@ select {
   background-color: rgb(44 44 44);
   color: #fff;
   border-radius: 3px;
+  cursor: pointer;
 }
 
 .grid-container {
@@ -79,4 +94,12 @@ select {
 .box-20 {
   background: rgb(44, 44, 44);
   border-bottom-right-radius: 5px;
+}
+
+#message {
+    text-align: center;
+    margin-top: 20px;
+    color: #aaa;
+    font-style: italic;
+    font-size: 0.9em;
 }
