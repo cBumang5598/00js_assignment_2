@@ -54,12 +54,10 @@ select {
   grid-template-columns: repeat(5, 116px);
   grid-auto-rows: minmax(100px, auto);
   grid-gap: 0;
-  text-align: center;
   color: #fff;
-  place-content: center;
-  border-radius: 10px;
+   place-content: center;
+  border-radius: 50px;
   padding-top: 20px;
-  padding-bottom: 100px;
 }
 
 .box {
