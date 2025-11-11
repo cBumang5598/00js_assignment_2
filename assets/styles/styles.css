@@ -22,7 +22,7 @@ h1 {
   text-align: center;
   color: #f90;
   font-size: 20px;
-  padding-top: 200px;
+  padding-top: 30px;
 }
 
 .shape-maker {
@@ -51,13 +51,13 @@ select {
 
 .grid-container {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  grid-auto-rows: minmax(200px, auto);
+  grid-template-columns: repeat(5, 116px);
+  grid-auto-rows: minmax(100px, auto);
   grid-gap: 0;
   text-align: center;
   color: #fff;
   place-content: center;
-  border-radius: 3px;
+  border-radius: 10px;
   padding-top: 20px;
   padding-bottom: 100px;
 }
