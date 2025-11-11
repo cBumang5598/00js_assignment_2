@@ -53,6 +53,10 @@ button {
   cursor: pointer;
 }
 
+button:hover {
+    background-color: #ffaa33;
+}
+
 select {
   padding-right: 150px;
   padding-top: 5px;
@@ -62,6 +66,10 @@ select {
   color: #fff;
   border-radius: 5px;
   cursor: pointer;
+}
+
+select:hover {
+  background-color: rgb(50 50 50);
 }
 
 .grid-container {
