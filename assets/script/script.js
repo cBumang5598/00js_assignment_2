@@ -3,7 +3,7 @@
 let boxes = document.querySelectorAll("#shape-grid div");
 let shapeList = [];
 let boxNumber = 0;
-let createBtn = document.getElementById("create-shape");
+let createButton = document.getElementById("create-shape");
 let shapeSelect = document.getElementById("shape-selector");
 let colorSelect = document.getElementById("color-selector");
 let grid = document.getElementById("shape-grid");
