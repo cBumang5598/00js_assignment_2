@@ -51,6 +51,7 @@ button {
   padding: 5px 15px 5px 15px;
   border-radius: 5px;
   cursor: pointer;
+  border: none;
 }
 
 button:hover {
@@ -58,13 +59,14 @@ button:hover {
 }
 
 select {
-   width: 230px;
+   width: 235px;
   padding-top: 5px;
   padding-bottom: 5px;
   background-color: rgb(44 44 44);
   color: #fff;
   border-radius: 5px;
   cursor: pointer;
+  border: none;
 }
 
 select:hover {
@@ -79,25 +81,41 @@ select:hover {
   color: #fff;
    place-content: center;
   padding-top: 20px;
+  border: none;
 }
 
 .box {
   background: rgb(44, 44, 44);
+  display: flex; 
+  align-items: center;
+  justify-content: center;
 }
 
 .box-1 {
   background: rgb(44, 44, 44);
   border-top-left-radius: 5px;
+  display: flex; 
+  align-items: center;
+  justify-content: center;
 }
 .box-5 {
   background: rgb(44, 44, 44);
   border-top-right-radius: 5px;
+  display: flex; 
+  align-items: center;
+  justify-content: center;
 }
 .box-16 {
   background: rgb(44, 44, 44);
   border-bottom-left-radius: 5px;
+  display: flex; 
+  align-items: center;
+  justify-content: center;
 }
 .box-20 {
   background: rgb(44, 44, 44);
   border-bottom-right-radius: 5px;
+  display: flex; 
+  align-items: center;
+  justify-content: center;
 }
