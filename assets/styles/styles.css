@@ -58,10 +58,9 @@ button:hover {
 }
 
 select {
-  padding-right: 150px;
+   width: 230px;
   padding-top: 5px;
   padding-bottom: 5px;
-  padding-left: 10px;
   background-color: rgb(44 44 44);
   color: #fff;
   border-radius: 5px;
