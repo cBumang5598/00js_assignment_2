@@ -58,6 +58,11 @@ button:hover {
     background-color: #ffaa33;
 }
 
+.reset-button {
+  margin-top: 15px;
+  text-align: center;
+}
+
 select {
    width: 235px;
   padding-top: 5px;
