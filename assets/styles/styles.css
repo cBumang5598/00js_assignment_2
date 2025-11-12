@@ -1,5 +1,4 @@
 @charset "utf-8";
-@import "./reset.css";
 
 :root {
   --color-blue: #09f;
@@ -24,6 +23,7 @@
 
 body {
   background-color: rgb(23, 23, 23);
+  font-family: sans-serif;
 }
 
 .container {
